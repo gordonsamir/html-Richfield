@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+<title>Dr. Smith Appointment Booking</title>
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, sans-serif;
+}
+body {
+background-color: #f0f2f5;
+padding: 20px;
+}
+.container {
+max-width: 600px;
+margin: 0 auto;
+background-color: white;
+padding: 30px;
+border-radius: 10px;
+box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+h1 {
+color: #2c3e50;
+margin-bottom: 20px;
+text-align: center;
+}
+.form-group {
+margin-bottom: 20px;
+}
+label {
+display: block;
+margin-bottom: 5px;
+color: #34495e;
+font-weight: bold;
+}
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="time"],
+select,
+textarea {
+width: 100%;
+padding: 10px;
+border: 1px solid #bdc3c7;
+border-radius: 5px;
+font-size: 16px;
+}
+select {
+background-color: white;
+}
+textarea {resize: vertical;
+min-height: 100px;
+}
+button {
+background-color: #3498db;
+color: white;
+padding: 12px 24px;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+width: 100%;
+font-size: 16px;
+font-weight: bold;
+transition: background-color 0.3s;
+}
+button:hover {
+background-color: #2980b9;
+}
+.required {
+color: #e74c3c;
+}
+</style>
+
+</head>
+
+<body>
+    <div class="container">
+        <h1>Dr. Smith Appointment Booking</h1>
+            <form action="#" method="POST" id="appointmentForm">
+            <div class="form-group">
+            <label for="fullname">Full Name <span class="required">*</span></label>
+            <input type="text" id="fullname" name="fullname" required>
+    </div>
+
+    <div class="form-group">
+        <label for="email">Email Address <span class="required">*</span></label>
+            <input type="email" id="email" name="email" required>
+    </div>
+    
+<div class="form-group">
+<label for="phone">Phone Number <span class="required">*</span></label>
+<input type="tel" id="phone" name="phone" pattern="[0-9]{10}" title="Please enter a valid 10-digit phone number" required>
+</div>
+<div class="form-group">
+<label for="date">Preferred Date <span class="required">*</span></label>
+<input type="date" id="date" name="date" required>
+</div>
+<div class="form-group">
+<label for="time">Preferred Time <span class="required">*</span></label>
+<input type="time" id="time" name="time" required>
+</div>
+<div class="form-group">
+<label for="appointmentType">Type of Appointment <span class="required">*</span></label>
+<select id="appointmentType" name="appointmentType" required>
+<option value="">Select an option</option>
+<option value="regular">Regular Checkup</option>
+<option value="followup">Follow-up Visit</option>
+<option value="consultation">New Consultation</option>
+<option value="emergency">Emergency</option>
+</select>
+</div>
+<div class="form-group">
+    <label for="symptoms">Symptoms/Reason for Visit <span class="required">*</span></label>
+<textarea id="symptoms" name="symptoms" required></textarea>
+</div>
+<div class="form-group">
+<label for="medicalHistory">Relevant Medical History</label>
+<textarea id="medicalHistory" name="medicalHistory"></textarea>
+</div>
+<button type="submit">Book Appointment</button>
+</form>
+</div>
+</body>
+</html>

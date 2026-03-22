@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>                
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Sign-Up Page</title>
+        <link rel="stylesheet"      href="styles_index.css">   
+
+        <script>
+            function showlogin() {
+                document.getElementById("loginForm").style.display = "block";
+            }
+        </script>
+        <script>
+            function profileform() {
+                const username = document.getElementById("username").value;
+                const errorDisplay = document.getElementById("usernameError");
+
+                if (username === "") {
+                    errorDisplay.innerHTML = "Username is required!";
+                    return false;
+                } else {
+                    errorDisplay.innerHTML = "";
+
+                    window.location.href = "Profile_Page.html";
+                    return false;
+                }
+            }
+        </script>
+        
+        
+    </head>
+
+    <body>
+        <header>
+            <img src="Images/Richfield_2.png" alt="Richfield picture: A flaming torch on white background" >
+             <ul class="nav-links">
+                
+                <li><a href="index.html">Home</a></li>
+                <li><a href="About_Page.html">About</a></li>
+                <li><a href="Sign-Up_Page.html">Sign-Up</a></li>
+                <li><a href="Profile_Page.html">Profile</a></li>
+                <li><a href="Feed_Page.html">Feed</a></li>
+            </ul>
+        </header>
+        <h1 id="top">Login</h1>
+
+        <button onclick="showlogin()">Connect Login</button><br>
+                
+                <form onsubmit="return profileform()">
+                <div class="form-group">
+                <div id="loginForm" style="display:none;">
+               
+                <label for="username">Username: </label>
+                <input type="text" id="username" name="username" required>
+                <span id="usernameError" style="color: red;"></span>   <br><br>
+
+                <label for="password">Password: </label>
+                <input type="password"  id="password" name="password" required>   
+                <span id="passwordError" style="color: red;"></span> <br><br>  
+
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button> <br><br></div>
+                </div>
+                </form>
+                
+                <br>
+                
+                <img src="Images/depositphotos_22064663-stock-photo-happy-friends-studying-together.jpg"
+                    alt="Students studying together" height="800" width="750">
+                
+                
+                <footer>
+                
+                    <ul>
+                
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="About_Page.html">About</a></li>
+                        <li><a href="Sign-Up_Page.html">Sign-Up</a></li>
+                        <li><a href="Profile_Page.html">Profile</a></li>
+                        <li><a href="Feed_Page.html">Feed</a></li>
+                    </ul>
+                    <a href="#top">Top</a>
+                    <p>Created: Samir Gordon <br>
+                        Student Number: 402422081</p>
+            
+            
+        </footer>
+    </body>
+
+    
+
+</html>
